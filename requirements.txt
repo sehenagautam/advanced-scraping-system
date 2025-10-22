@@ -1,0 +1,6 @@
+sib-api-v3-sdk
+requests
+python-dateutil
+openpyxl
+trafilatura
+beautifulsoup4
