@@ -6,3 +6,12 @@ trafilatura
 beautifulsoup4
 aiohttp
 tqdm
+spacy
+keybert
+sentence-transformers
+requests-html
+fake-useragent
+playwright
+lxml
+pandas
+selenium
